@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Guesser</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Zgadnij kolor</h1>
+        </header>
+        
+        <div id="color-display" class="color-display"></div>
+        
+        <div class="question">
+            <p>Jaki to kolor?</p>
+            <h2 id="color-code">#2B87D5</h2>
+        </div>
+        
+        <div id="options-container" class="options-container">
+            <!-- Opcje kolorów będą generowane przez JavaScript -->
+        </div>
+
+        <div id="result-message" class="result-message">
+            <!-- Wiadomość o wyniku (poprawnie/błędnie) -->
+        </div>
+
+        <button id="next-button" class="next-button">Dalej</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
